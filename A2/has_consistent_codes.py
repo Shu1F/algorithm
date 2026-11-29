@@ -1,3 +1,14 @@
+# def has_consistent_codes(ids, codes):
+#     assign_dict = {}
+#     for idx, id in enumerate(ids):
+#         if id not in assign_dict:
+#             assign_dict[id] = codes[idx]
+#         elif assign_dict[id] != codes[idx]:
+#             return False
+#     return True
+
+
+
 def has_consistent_codes(ids, codes):
     assign_dict = {}
     for idx, id in enumerate(ids):
