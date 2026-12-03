@@ -33,8 +33,6 @@ def first_removal_for_mirror(readings):
         return right_idx
     
     return -1
-        
-
 
 def main():
     # print(first_removal_for_mirror([1, 2, 2, 1, 1]))     # 3
