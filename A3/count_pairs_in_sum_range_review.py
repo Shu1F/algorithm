@@ -3,8 +3,6 @@ def count_pairs_in_sum_range(a, b, low, high):
     left = len(a)
     right = len(a)
 
-    idx_b = 0
-
     for value_b in b:
         # left
         while left > 0 and a[left - 1] >= low - value_b:
